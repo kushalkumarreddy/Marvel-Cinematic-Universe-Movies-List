@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCU Archive — Every Story. One Journey.</title>
+  <meta name="description" content="Explore the Marvel Cinematic Universe through its official movies and live-action series. Follow the timeline, browse verified characters, and track your personal watch progress.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-v6pLIX8K.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/icons-Dooncud4.js">
+  <link rel="modulepreload" crossorigin href="/assets/react-vendor-cch4WqNf.js">
+  <link rel="modulepreload" crossorigin href="/assets/archive-data-iX5HZ_hn.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-CB_rDXLZ.css">
+</head>
+<body>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("mcu-archive-theme");
+        var valid = ["light", "stark", "cap", "spidey", "panther", "hulk"];
+        if (saved && valid.indexOf(saved) !== -1) {
+          document.body.classList.add("theme-" + saved);
+        }
+      } catch (e) {
+        /* localStorage unavailable — default dark theme applies */
+      }
+    })();
+  </script>
+  <div id="root"></div>
+</body>
+</html>

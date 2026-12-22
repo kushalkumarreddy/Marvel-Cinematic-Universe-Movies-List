@@ -1,269 +1,39 @@
-# 🦸 MCU Archive
+# MCU Archive
 
-### Marvel Cinematic Universe Timeline & Character Encyclopedia
+A frontend-only, privacy-first **Marvel Cinematic Universe (MCU)** archive focused strictly on **official MCU movies and verified live-action series**, featuring a release/chronological timeline, character encyclopedia, and personal watch tracker built with **React**, **Vite**, **JavaScript**, **HTML5**, **CSS3**, and **Lucide React**.
 
-A complete **Marvel Cinematic Universe archive** for exploring MCU movies, series, special presentations, characters, timelines, and personal watch progress.
+## Features
 
-The project is designed as a single interactive experience for discovering the MCU from **Phase One through the Multiverse Saga**.
+- **Focused Official MCU Catalogue (`2026-12-22`):** `70` official MCU titles (`68` Released, `2` Upcoming) — `40` theatrical movies (`39` released, `1` upcoming) and `30` verified live-action series (`29` released across Disney+ & *The Defenders Saga*, `1` upcoming). Animated productions, Special Presentations, shorts/One-Shots, disputed series, and non-MCU franchises are excluded.
+- **5-Link Floating Navigation:** `Home`, `Movies & Series`, `Timeline`, `Characters`, and `My Progress`, paired with expandable Search, 7-Theme selector, and Spoiler-Safe toggle.
+- **Dedicated Movies & Series Catalogue (`#/collection`):** Filterable poster grid with quick chips for `All Titles`, `MCU Movies`, `Live-Action Series`, watch status, phase, search, and sorting.
+- **Two Distinct Timeline Modes (`#/timeline`):**
+  - **Release Order** grouped by phase (`Phase One`–`Phase Six` + `The Defenders Saga`).
+  - **Chronological Story Order** (`70/70` mapped) with explicit `Approx`, `Disputed`, and `Multiverse` accuracy badges.
+- **Personal Watch Tracker & The Archive Milestone (`#/progress`):**
+  - Dynamic statistics (`Total Movies & Series`, `Watched`, `Remaining`, `Completion Percentage`), Saga & format breakdowns (`MCU Movies`, `Live-Action Series`), clickable Phase Completion, Continue Watching, and Undo toast for bulk actions.
+  - **The Archive Milestone:** Read-only achievement panel tracking `First Chapter` (`1`), `Hero in Training` (`10`), `Universe Explorer` (`25`), `Saga Master` (`50`), `MCU Legend` (`100`, future milestone), and `Complete Archive` (all released titles). Never counts upcoming titles and never modifies watch progress.
+  - Unified **Favorites** hub for Movies, Live-Action Series, and Characters.
+- **MCU Character Encyclopedia (`#/characters`):** `36` verified on-screen characters with portrait grid cards, role filters (`Heroes`, `Villains`, `Supporting Characters`, `Cosmic Characters`, `Favorites`), affiliation/appearance-type/phase filters, and detailed modals separating **Movies Featuring** and **Live-Action Series Featuring** plus released-only watch progress.
+- **Airtight Spoiler-Safe Mode:** Hides bios, recaps, affiliations, debuts, status, and appearance lists across cards, modals, and search.
+- **7 Themes:** `Cinema Dark`, `Cinema Light`, `Stark Tech`, `First Avenger`, `Web-Slinger`, `Wakanda Forever`, and `Gamma Green`.
+- **100% Local & Private:** Versioned `localStorage` persistence (`3.0.0`) with safe non-destructive migration, validated JSON Export/Import, and confirmed destructive resets. No backend, database, accounts, API keys, or tracking.
 
----
-
-## 🎬 Features
-
-### MCU Timeline
-
-* Complete MCU chronology
-* Movies, Disney+ series, and special presentations
-* Browse titles by phase
-* Sort titles by release date
-* Expand individual titles for more information
-* Search titles by name
-* Phase-based watch progress
-* Watched and unwatched status tracking
-
-### 📊 Watch Progress Dashboard
-
-The dashboard provides a personal overview of your MCU journey.
-
-* Total titles
-* Watched titles
-* Remaining titles
-* Completion percentage
-* Visual progress bar
-* Continue Watching
-* Jump directly to the next title
-* Completion celebration when everything is watched
-
-### 🦸 Character Encyclopedia
-
-Explore MCU characters including:
-
-* Heroes
-* Villains
-* Anti-Heroes
-* Cosmic beings
-* Gods
-* Mutants
-* Aliens
-* Humans
-* Synthetic characters
-
-Character profiles include information such as:
-
-* Name
-* Alias
-* Species
-* Affiliation
-* Status
-* First appearance
-* Powers
-* Abilities
-* MCU appearances
-
-### 🔎 Character Search & Filtering
-
-Characters can be explored using:
-
-* Character search
-* Affiliation filtering
-* Phase filtering
-* Character categories
-* Favorites
-* Reset filters
-* Popular character shortcuts
-
-### ⭐ Favorites
-
-Save characters as favorites and quickly access your preferred MCU characters.
-
-### 🎭 Character Profiles
-
-Each character has an interactive profile containing detailed information and their MCU appearances.
-
-You can also:
-
-* Open their first appearance
-* Jump directly to the related timeline title
-* View their appearances
-* Mark all appearances as watched
-* Unmark all appearances
-* Add or remove the character from favorites
-
----
-
-## 🎨 Themes
-
-The website includes multiple visual themes.
-
-Available themes include:
-
-* 🌑 Dark
-* ☀️ Cinema Light
-* 🟥 Iron Man / Stark
-* 🔵 Captain America
-* 🕷️ Spider-Man
-* 🟣 Black Panther
-* 🟢 Hulk
-
-The selected theme is stored locally so it can persist between visits.
-
----
-
-## 📱 Responsive Design
-
-The interface is designed to work across different screen sizes, including desktop, tablet, and mobile layouts.
-
-The navigation, timeline cards, character grid, filters, buttons, and character profiles adapt for smaller screens.
-
----
-
-## ♿ Accessibility
-
-The project includes accessibility-focused features such as:
-
-* Keyboard focus states
-* Skip-to-content link
-* Keyboard interaction for timeline cards
-* Reduced-motion support
-* ARIA labels and roles
-* Accessible buttons and controls
-
----
-
-## 🛠️ Technologies
-
-* **HTML5**
-* **CSS3**
-* **JavaScript**
-* **Google Fonts**
-* **LocalStorage**
-* **Git**
-* **GitHub**
-* **GitHub Pages**
-
----
-
-## 📂 Project Structure
-
-```text
-Marvel-Cinematic-Universe-Movies-List/
-│
-├── index.html
-└── README.md
-```
-
-The current project is implemented as a self-contained HTML application with its styling and JavaScript functionality included in the project.
-
----
-
-## 🚀 Live Website
-
-**MCU Archive**
-
-https://kushalkumarreddy.github.io/Marvel-Cinematic-Universe-Movies-List/
-
----
-
-## 💻 Run Locally
-
-### Clone the repository
+## Getting Started
 
 ```bash
-git clone https://github.com/kushalkumarreddy/Marvel-Cinematic-Universe-Movies-List.git
+npm install
+npm run dev        # Start local development server
+npm run check:data # Validate official MCU movies, live-action series, chronology & characters
+npm run build      # Build production bundle into dist/
+npm run preview    # Preview the compiled production build locally
 ```
 
-### Open the project
+## Documentation
 
-```bash
-cd Marvel-Cinematic-Universe-Movies-List
-```
+- See [PROJECT_STATUS.md](PROJECT_STATUS.md) for phase-by-phase progress history.
+- See [FINAL_QA_REPORT.md](FINAL_QA_REPORT.md) for full test, data verification, responsive, and asset review results.
 
-Open:
+## Disclaimer
 
-```text
-index.html
-```
-
-in your browser.
-
-For development, you can also open the project in **VS Code** and use a local development server such as Live Server.
-
----
-
-## 📤 Update the Website
-
-After making changes:
-
-```bash
-git add .
-git commit -m "Update MCU Archive"
-git pull origin main --rebase
-git push origin main
-```
-
-GitHub Pages will then update the deployed website.
-
----
-
-## 🎯 Project Goals
-
-The goal of MCU Archive is to create a single place where users can:
-
-```text
-Browse MCU Timeline
-        ↓
-Find a Movie / Series / Special
-        ↓
-Explore Characters
-        ↓
-Open Character Profile
-        ↓
-Track Watch Progress
-        ↓
-Continue Their MCU Journey
-```
-
----
-
-## 🔮 Future Improvements
-
-Potential improvements include:
-
-* Movie ratings and reviews
-* Advanced movie detail pages
-* Character relationships
-* Trailer integration
-* More detailed MCU timeline information
-* Watch statistics
-* Custom watchlists
-* Improved mobile experience
-* Additional MCU content
-* More character information
-
----
-
-## 📌 Project Status
-
-**Active Development**
-
-MCU Archive is an ongoing personal web development project focused on building an interactive MCU timeline, character encyclopedia, and watch-tracking experience.
-
----
-
-## 👨‍💻 Author
-
-**Kushal Kumar Reddy**
-
-Computer Science & Engineering Student
-
----
-
-## ⭐ Support
-
-If you like the project, consider giving the repository a ⭐ on GitHub.
-
----
-
-### 🦸 MCU Archive
-
-**Every Story. One Chronology.**
+MCU Archive is an independent, unofficial fan-made project. It is not affiliated with, endorsed by, or sponsored by Marvel Studios, Disney, or any related company. All respective trademarks and copyrights belong to their owners.

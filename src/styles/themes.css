@@ -1,0 +1,96 @@
+/* =====================================================================
+   THEMES — Cinema Dark, Cinema Light & 5 Hero Accent Themes
+   ===================================================================== */
+body.theme-light {
+  --bg-primary: #f5f5f2;
+  --bg-secondary: #ecece7;
+  --card-bg: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-surface: #f0f0eb;
+  --bg: #f5f5f2;
+  --bg-band: #ecece7;
+  --bg-card: #ffffff;
+  --bg-elevated-surface: #f8f8f5;
+  --surface-2: #eaeae4;
+  --text-primary: #0f0f11;
+  --text-secondary: #43434a;
+  --text-muted: #5d5d66;
+  --border-subtle: rgba(0, 0, 0, 0.12);
+  --border-soft: rgba(0, 0, 0, 0.08);
+  --border-color: rgba(0, 0, 0, 0.12);
+  --line-soft: rgba(0, 0, 0, 0.08);
+  --gold-accent: #8f6a25;
+  --gold-accent-rgb: 143, 106, 37;
+  --floating-nav-bg: rgba(255, 255, 255, 0.90);
+  --floating-nav-border: rgba(0, 0, 0, 0.11);
+  --outline-btn-color: #101012;
+  --outline-btn-border: rgba(0, 0, 0, 0.28);
+  --outline-btn-hover-bg: rgba(0, 0, 0, 0.05);
+  --card-shadow: 0 8px 24px -16px rgba(0, 0, 0, 0.14);
+  --card-shadow-hover: 0 18px 34px -16px rgba(0, 0, 0, 0.22);
+  --modal-shadow: 0 0 0 1px rgba(0, 0, 0, 0.09), 0 28px 64px -20px rgba(0, 0, 0, 0.28);
+}
+
+body.theme-light .cinematic-hero .btn-outline,
+body.theme-light .hero .btn-outline {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.52);
+  background: rgba(7, 7, 7, 0.35);
+}
+body.theme-light .cinematic-hero .btn-outline:hover,
+body.theme-light .hero .btn-outline:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+body.theme-light .nav-link-item.active,
+body.theme-light .nav-link-item.active:hover {
+  background: var(--marvel-red);
+  color: #ffffff;
+}
+body.theme-light .phase-mini-card,
+body.theme-light .stat-card,
+body.theme-light .breakdown-panel,
+body.theme-light .milestone-panel {
+  background: #ffffff;
+}
+body.theme-light .milestone-tile {
+  background: #f6f6f2;
+}
+body.theme-light .milestone-tile.is-unlocked {
+  background: linear-gradient(180deg, rgba(var(--gold-accent-rgb), 0.10), #ffffff);
+}
+
+body.theme-stark {
+  --marvel-red: #e9532e;
+  --marvel-red-rgb: 233, 83, 46;
+  --red-deep: #b83a1c;
+  --red-dim: #4c230d;
+  --gold-accent: #d4ad58;
+  --gold-accent-rgb: 212, 173, 88;
+}
+body.theme-cap {
+  --marvel-red: #4c7cf0;
+  --marvel-red-rgb: 76, 124, 240;
+  --red-deep: #2952be;
+  --red-dim: #10204d;
+}
+body.theme-spidey {
+  --marvel-red: #ef3b46;
+  --marvel-red-rgb: 239, 59, 70;
+  --red-deep: #2851d8;
+  --red-dim: #0d1d4a;
+}
+body.theme-panther {
+  --marvel-red: #a855f7;
+  --marvel-red-rgb: 168, 85, 247;
+  --red-deep: #7e22ce;
+  --red-dim: #2b1046;
+  --gold-accent: #d4ad58;
+  --gold-accent-rgb: 212, 173, 88;
+}
+body.theme-hulk {
+  --marvel-red: #34d399;
+  --marvel-red-rgb: 52, 211, 153;
+  --red-deep: #059669;
+  --red-dim: #064e3b;
+}
